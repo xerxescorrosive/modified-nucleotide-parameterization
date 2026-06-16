@@ -1,0 +1,39 @@
+# Gaussian files
+*.chk
+*.log
+*.fchk
+*.com~
+*.gjf~
+
+# Amber/LEaP temporary files
+leap.log
+*.inpcrd
+*.prmtop
+*.rst7
+*.mdcrd
+*.mdout
+*.out
+
+# Parameterization output directories
+*_parameterization/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
